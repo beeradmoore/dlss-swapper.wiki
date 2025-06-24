@@ -38,7 +38,7 @@ Below this there is a grid with 4 columns. This contains all the text data used 
 `New translation` is an input filed where you can input new text. The box will have a red border if no text is present, making it easier to see entries that are missing data. You can press return to move onto the next entry or shift+return to add a new line.
 
 > [!NOTE]
-> If a translation has `\n` written this is will be displayed within DLSS Swapper a new line. In this case you wouldn't want to press shift+return to make a new line as DLSS Swapper is expecting `\n` characters, so input those as `\n`.
+> To create a new line in a translation press `shift`+`return`.
 
 ## Creating new translations
 
