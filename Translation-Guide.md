@@ -73,7 +73,7 @@ However not everyone is a developer, or has ever heard of git. I don't expect th
 
 Once you have your published your translation file here are the steps required to get it into DLSS Swapper.
 
-- Branch from `feature/translations-setup` (in future this will be `main`), named `feature/<something about this translation>`
+- Branch from `main`, named `feature/<something about this translation>`
 - Go to the `src\Translations` directory
 - If you are updating an existing translation:
   - Go to the folder with the language code you are updating
