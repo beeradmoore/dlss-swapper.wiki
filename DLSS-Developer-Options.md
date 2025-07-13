@@ -7,6 +7,8 @@ If you have enabled these options and uninstalled DLSS Swapper please see [disab
 
 WIP 
 
+For now see [this video](https://www.youtube.com/watch?v=wxN6qesUgN8) by Mostly Positive Reviews to to see how to use the on-screen indicator.
+
 ## Enable logging to file
 
 WIP 
